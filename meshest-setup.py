@@ -8,7 +8,7 @@ import argparse, hashlib, json, os, platform, re, stat, subprocess, sys, tarfile
 import urllib.request
 from pathlib import Path
 
-PUBLISHER = 'https://raw.githubusercontent.com/Meshest/releases/'
+PUBLISHER = 'https://raw.githubusercontent.com/MeshestAI/releases/'
 PREPARATION = 'meshest-pilot/service/ops/private-pilot/package-connector.py'
 LIMIT = 8192
 
@@ -109,7 +109,7 @@ def failure_message(error):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--release', required=True, help='Immutable commit in the independent Meshest/releases publisher')
+    parser.add_argument('--release', required=True, help='Immutable commit in the independent MeshestAI/releases publisher')
     parser.add_argument('--archive', required=True, type=Path)
     parser.add_argument('--destination', required=True, type=Path)
     args = parser.parse_args()
